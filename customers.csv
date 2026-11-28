@@ -1,0 +1,201 @@
+customer_id,customer_name,gender,age,city,state,signup_date
+1,Arun Reddy,Male,33,Coimbatore,Tamil Nadu,2022-05-23
+2,Swathi Raj,Female,21,Coimbatore,Tamil Nadu,2022-01-31
+3,Vignesh Nair,Male,54,Coimbatore,Tamil Nadu,2022-07-23
+4,Sneha Nair,Female,56,Pune,Maharashtra,2022-10-12
+5,Meena Iyer,Female,36,Chennai,Tamil Nadu,2022-06-09
+6,Naveen Raj,Male,43,Bengaluru,Karnataka,2022-04-10
+7,Kavya Krishnan,Female,21,Mumbai,Maharashtra,2024-01-18
+8,Swathi Raj,Female,24,Kolkata,West Bengal,2023-07-20
+9,Pooja Sharma,Male,23,Hyderabad,Telangana,2022-02-16
+10,Lakshmi Raj,Male,25,Bengaluru,Karnataka,2023-01-25
+11,Ajay Sharma,Male,42,Hyderabad,Telangana,2022-12-30
+12,Rahul Raj,Male,53,Bengaluru,Karnataka,2024-01-17
+13,Meena Patel,Female,36,Bengaluru,Karnataka,2023-10-18
+14,Anitha Sharma,Male,33,Pune,Maharashtra,2024-04-21
+15,Naveen Iyer,Female,23,Chennai,Tamil Nadu,2022-08-05
+16,Naveen Nair,Female,44,Kochi,Kerala,2023-10-21
+17,Suresh Reddy,Male,34,Kolkata,West Bengal,2024-02-02
+18,Swathi Reddy,Female,56,Pune,Maharashtra,2023-02-13
+19,Anitha Selvam,Female,24,Mumbai,Maharashtra,2024-02-13
+20,Priya Selvam,Male,46,Chennai,Tamil Nadu,2023-09-03
+21,Manoj Iyer,Female,52,Coimbatore,Tamil Nadu,2022-09-15
+22,Arun Raj,Female,60,Pune,Maharashtra,2022-12-15
+23,Lakshmi Iyer,Male,48,Coimbatore,Tamil Nadu,2022-01-04
+24,Ravi Selvam,Male,59,Hyderabad,Telangana,2022-11-02
+25,Pooja Nair,Male,42,Pune,Maharashtra,2024-02-20
+26,Swathi Das,Male,57,Madurai,Tamil Nadu,2022-11-28
+27,Arun Raj,Female,38,Kolkata,West Bengal,2022-09-03
+28,Anitha Krishnan,Male,24,Chennai,Tamil Nadu,2024-01-20
+29,Karthik Das,Male,27,Kolkata,West Bengal,2023-11-07
+30,Swathi Selvam,Female,52,Kolkata,West Bengal,2024-06-12
+31,Sneha Nair,Male,38,Kochi,Kerala,2023-02-13
+32,Ajay Das,Female,26,Mumbai,Maharashtra,2022-09-11
+33,Karthik Sharma,Male,56,Bengaluru,Karnataka,2023-07-22
+34,Harish Nair,Male,23,Bengaluru,Karnataka,2023-12-26
+35,Anitha Raj,Male,40,Chennai,Tamil Nadu,2022-03-14
+36,Anitha Reddy,Female,32,Pune,Maharashtra,2023-07-07
+37,Harish Krishnan,Female,34,Madurai,Tamil Nadu,2024-03-14
+38,Sneha Nair,Male,25,Kolkata,West Bengal,2023-11-06
+39,Kavya Iyer,Female,48,Delhi,Delhi,2024-06-03
+40,Priya Kumar,Female,40,Chennai,Tamil Nadu,2024-03-30
+41,Anitha Nair,Male,53,Coimbatore,Tamil Nadu,2023-04-05
+42,Sneha Selvam,Female,48,Madurai,Tamil Nadu,2022-09-13
+43,Ajay Das,Male,22,Coimbatore,Tamil Nadu,2023-10-30
+44,Arun Raj,Male,29,Pune,Maharashtra,2023-02-21
+45,Deepa Nair,Female,22,Kolkata,West Bengal,2022-06-18
+46,Arun Iyer,Female,48,Delhi,Delhi,2022-10-20
+47,Swathi Patel,Male,31,Delhi,Delhi,2022-10-31
+48,Divya Krishnan,Male,39,Bengaluru,Karnataka,2022-02-28
+49,Harish Patel,Male,22,Chennai,Tamil Nadu,2023-06-05
+50,Meena Raj,Male,34,Coimbatore,Tamil Nadu,2023-02-18
+51,Harish Nair,Male,58,Coimbatore,Tamil Nadu,2022-03-25
+52,Harish Krishnan,Female,35,Delhi,Delhi,2022-07-29
+53,Anitha Reddy,Female,27,Mumbai,Maharashtra,2023-11-19
+54,Ajay Sharma,Male,19,Hyderabad,Telangana,2023-04-15
+55,Harish Raj,Male,53,Kochi,Kerala,2022-08-07
+56,Rahul Selvam,Female,23,Pune,Maharashtra,2024-06-19
+57,Kavya Reddy,Male,47,Bengaluru,Karnataka,2024-05-03
+58,Lakshmi Krishnan,Male,54,Pune,Maharashtra,2022-11-03
+59,Suresh Reddy,Male,25,Coimbatore,Tamil Nadu,2024-01-31
+60,Suresh Reddy,Female,57,Pune,Maharashtra,2022-08-04
+61,Vignesh Reddy,Female,35,Mumbai,Maharashtra,2024-05-16
+62,Karthik Iyer,Female,21,Chennai,Tamil Nadu,2022-01-04
+63,Suresh Reddy,Male,47,Mumbai,Maharashtra,2023-07-19
+64,Swathi Kumar,Male,23,Delhi,Delhi,2023-12-09
+65,Swathi Kumar,Female,56,Madurai,Tamil Nadu,2023-07-20
+66,Sneha Selvam,Male,38,Madurai,Tamil Nadu,2023-01-09
+67,Kavya Nair,Male,25,Chennai,Tamil Nadu,2022-12-29
+68,Sneha Krishnan,Male,34,Pune,Maharashtra,2024-06-04
+69,Meena Iyer,Male,30,Madurai,Tamil Nadu,2024-01-25
+70,Sneha Nair,Female,29,Mumbai,Maharashtra,2024-03-17
+71,Manoj Kumar,Female,33,Coimbatore,Tamil Nadu,2022-07-24
+72,Kavya Reddy,Male,33,Kolkata,West Bengal,2022-01-25
+73,Manoj Sharma,Female,23,Bengaluru,Karnataka,2024-03-02
+74,Kavya Das,Female,53,Hyderabad,Telangana,2022-12-06
+75,Priya Reddy,Male,56,Chennai,Tamil Nadu,2022-09-29
+76,Priya Krishnan,Female,41,Chennai,Tamil Nadu,2024-01-17
+77,Sneha Krishnan,Male,43,Mumbai,Maharashtra,2023-08-14
+78,Rahul Kumar,Female,19,Bengaluru,Karnataka,2023-06-17
+79,Vignesh Sharma,Female,23,Pune,Maharashtra,2023-11-12
+80,Pooja Sharma,Male,38,Mumbai,Maharashtra,2023-06-04
+81,Sneha Sharma,Female,37,Hyderabad,Telangana,2023-07-22
+82,Vignesh Iyer,Female,30,Madurai,Tamil Nadu,2023-09-23
+83,Lakshmi Iyer,Male,38,Kochi,Kerala,2022-10-21
+84,Sneha Krishnan,Female,48,Bengaluru,Karnataka,2023-03-29
+85,Vignesh Das,Female,29,Kolkata,West Bengal,2023-11-06
+86,Lakshmi Das,Female,24,Coimbatore,Tamil Nadu,2024-04-18
+87,Lakshmi Nair,Male,28,Bengaluru,Karnataka,2022-01-26
+88,Anitha Patel,Male,48,Chennai,Tamil Nadu,2023-03-01
+89,Vignesh Iyer,Female,44,Kochi,Kerala,2022-09-07
+90,Arun Raj,Female,33,Madurai,Tamil Nadu,2022-06-30
+91,Ajay Kumar,Male,26,Pune,Maharashtra,2023-04-13
+92,Ajay Das,Female,47,Madurai,Tamil Nadu,2023-09-20
+93,Sneha Das,Female,29,Pune,Maharashtra,2024-02-01
+94,Ajay Reddy,Male,59,Kolkata,West Bengal,2022-10-11
+95,Deepa Nair,Female,47,Pune,Maharashtra,2022-03-21
+96,Anitha Reddy,Female,39,Hyderabad,Telangana,2023-07-08
+97,Suresh Selvam,Male,43,Coimbatore,Tamil Nadu,2023-12-12
+98,Vignesh Raj,Female,45,Madurai,Tamil Nadu,2022-12-05
+99,Ajay Iyer,Male,32,Pune,Maharashtra,2024-05-02
+100,Manoj Krishnan,Male,55,Delhi,Delhi,2023-01-25
+101,Arun Sharma,Female,43,Kolkata,West Bengal,2024-05-23
+102,Swathi Das,Male,50,Delhi,Delhi,2022-08-13
+103,Sneha Patel,Male,43,Hyderabad,Telangana,2022-12-11
+104,Meena Patel,Male,58,Delhi,Delhi,2023-07-01
+105,Manoj Krishnan,Male,24,Chennai,Tamil Nadu,2023-10-21
+106,Suresh Patel,Male,22,Delhi,Delhi,2022-09-24
+107,Naveen Nair,Female,39,Delhi,Delhi,2022-12-12
+108,Rahul Iyer,Female,24,Delhi,Delhi,2023-04-27
+109,Swathi Kumar,Female,33,Chennai,Tamil Nadu,2023-10-28
+110,Divya Kumar,Male,31,Coimbatore,Tamil Nadu,2024-05-09
+111,Pooja Selvam,Male,27,Chennai,Tamil Nadu,2023-04-30
+112,Harish Nair,Female,35,Coimbatore,Tamil Nadu,2024-02-25
+113,Meena Krishnan,Male,29,Mumbai,Maharashtra,2022-11-15
+114,Harish Kumar,Female,55,Coimbatore,Tamil Nadu,2023-11-25
+115,Manoj Nair,Male,56,Delhi,Delhi,2023-12-09
+116,Priya Reddy,Male,55,Bengaluru,Karnataka,2024-03-12
+117,Kavya Das,Female,42,Chennai,Tamil Nadu,2022-03-12
+118,Naveen Kumar,Female,50,Pune,Maharashtra,2022-04-19
+119,Kavya Patel,Male,46,Delhi,Delhi,2022-06-30
+120,Rahul Krishnan,Female,48,Pune,Maharashtra,2023-03-23
+121,Rahul Sharma,Male,24,Kochi,Kerala,2022-10-13
+122,Anitha Patel,Female,40,Kolkata,West Bengal,2022-01-30
+123,Naveen Selvam,Female,32,Kolkata,West Bengal,2022-12-30
+124,Naveen Reddy,Female,54,Hyderabad,Telangana,2022-01-11
+125,Vignesh Raj,Male,45,Pune,Maharashtra,2023-05-16
+126,Anitha Patel,Female,47,Pune,Maharashtra,2024-03-22
+127,Karthik Reddy,Male,44,Chennai,Tamil Nadu,2023-12-10
+128,Lakshmi Krishnan,Female,49,Bengaluru,Karnataka,2023-07-21
+129,Kavya Iyer,Female,41,Pune,Maharashtra,2023-12-21
+130,Rahul Reddy,Female,33,Kolkata,West Bengal,2022-05-04
+131,Naveen Raj,Male,31,Bengaluru,Karnataka,2022-08-10
+132,Rahul Krishnan,Female,25,Kolkata,West Bengal,2024-05-02
+133,Lakshmi Nair,Female,30,Bengaluru,Karnataka,2022-11-06
+134,Swathi Selvam,Female,21,Chennai,Tamil Nadu,2022-02-25
+135,Lakshmi Selvam,Female,25,Pune,Maharashtra,2024-06-12
+136,Harish Reddy,Female,49,Chennai,Tamil Nadu,2023-03-28
+137,Meena Kumar,Female,49,Mumbai,Maharashtra,2022-04-27
+138,Manoj Patel,Male,55,Coimbatore,Tamil Nadu,2023-10-07
+139,Suresh Selvam,Female,24,Chennai,Tamil Nadu,2022-09-12
+140,Swathi Iyer,Male,52,Coimbatore,Tamil Nadu,2023-01-25
+141,Ajay Reddy,Female,38,Kolkata,West Bengal,2023-08-06
+142,Divya Krishnan,Male,32,Kochi,Kerala,2023-10-03
+143,Rahul Raj,Male,34,Bengaluru,Karnataka,2022-06-27
+144,Karthik Selvam,Male,45,Pune,Maharashtra,2023-04-07
+145,Deepa Reddy,Male,33,Kochi,Kerala,2022-10-23
+146,Ajay Raj,Male,35,Hyderabad,Telangana,2024-03-17
+147,Vignesh Iyer,Male,53,Kochi,Kerala,2022-08-19
+148,Rahul Selvam,Male,22,Madurai,Tamil Nadu,2022-06-19
+149,Pooja Krishnan,Female,47,Hyderabad,Telangana,2022-05-08
+150,Lakshmi Iyer,Female,51,Kolkata,West Bengal,2023-07-07
+151,Ajay Raj,Male,46,Kolkata,West Bengal,2024-01-23
+152,Pooja Reddy,Male,24,Mumbai,Maharashtra,2022-08-23
+153,Harish Kumar,Female,55,Kochi,Kerala,2022-02-11
+154,Deepa Das,Female,36,Madurai,Tamil Nadu,2022-07-05
+155,Sneha Patel,Male,49,Kochi,Kerala,2022-12-23
+156,Naveen Sharma,Male,29,Delhi,Delhi,2022-12-04
+157,Deepa Reddy,Female,54,Delhi,Delhi,2022-02-07
+158,Karthik Sharma,Female,39,Kolkata,West Bengal,2022-04-29
+159,Ravi Kumar,Female,45,Delhi,Delhi,2022-02-25
+160,Ravi Sharma,Female,59,Bengaluru,Karnataka,2023-03-29
+161,Vignesh Reddy,Male,37,Chennai,Tamil Nadu,2023-03-25
+162,Priya Kumar,Male,29,Kolkata,West Bengal,2022-11-15
+163,Arun Das,Female,24,Pune,Maharashtra,2022-08-19
+164,Ajay Raj,Male,50,Coimbatore,Tamil Nadu,2024-01-04
+165,Ravi Reddy,Female,49,Hyderabad,Telangana,2023-04-29
+166,Ajay Das,Male,43,Bengaluru,Karnataka,2022-07-15
+167,Ravi Selvam,Male,36,Kochi,Kerala,2024-03-02
+168,Naveen Das,Female,19,Delhi,Delhi,2022-10-17
+169,Harish Krishnan,Female,28,Hyderabad,Telangana,2023-04-03
+170,Deepa Sharma,Female,54,Pune,Maharashtra,2024-02-21
+171,Manoj Patel,Female,31,Pune,Maharashtra,2023-12-16
+172,Harish Iyer,Male,45,Bengaluru,Karnataka,2022-02-14
+173,Deepa Iyer,Female,60,Mumbai,Maharashtra,2022-06-05
+174,Divya Selvam,Female,25,Kolkata,West Bengal,2024-06-14
+175,Priya Das,Female,19,Kolkata,West Bengal,2024-01-10
+176,Sneha Selvam,Male,49,Madurai,Tamil Nadu,2024-03-11
+177,Naveen Krishnan,Female,60,Hyderabad,Telangana,2022-03-24
+178,Swathi Iyer,Female,59,Mumbai,Maharashtra,2024-01-06
+179,Swathi Kumar,Male,34,Kolkata,West Bengal,2023-10-09
+180,Anitha Raj,Female,25,Hyderabad,Telangana,2024-02-18
+181,Ajay Selvam,Female,20,Coimbatore,Tamil Nadu,2022-02-17
+182,Divya Reddy,Female,42,Mumbai,Maharashtra,2023-03-18
+183,Anitha Das,Female,55,Madurai,Tamil Nadu,2023-11-30
+184,Meena Selvam,Male,58,Madurai,Tamil Nadu,2024-06-10
+185,Pooja Nair,Female,56,Delhi,Delhi,2022-05-27
+186,Ajay Reddy,Female,35,Bengaluru,Karnataka,2023-11-14
+187,Ajay Reddy,Male,23,Chennai,Tamil Nadu,2023-03-29
+188,Harish Reddy,Female,35,Mumbai,Maharashtra,2023-04-13
+189,Vignesh Iyer,Female,25,Hyderabad,Telangana,2022-08-31
+190,Harish Sharma,Female,37,Delhi,Delhi,2022-01-23
+191,Rahul Kumar,Male,57,Delhi,Delhi,2024-02-03
+192,Lakshmi Nair,Female,33,Kolkata,West Bengal,2023-10-14
+193,Pooja Reddy,Male,59,Bengaluru,Karnataka,2022-04-10
+194,Lakshmi Patel,Male,56,Chennai,Tamil Nadu,2023-01-09
+195,Karthik Reddy,Female,45,Madurai,Tamil Nadu,2022-06-29
+196,Suresh Das,Female,52,Bengaluru,Karnataka,2023-05-29
+197,Meena Reddy,Female,37,Hyderabad,Telangana,2024-02-04
+198,Priya Patel,Male,28,Mumbai,Maharashtra,2024-02-12
+199,Manoj Das,Female,24,Bengaluru,Karnataka,2024-03-20
+200,Arun Reddy,Male,48,Delhi,Delhi,2023-01-13

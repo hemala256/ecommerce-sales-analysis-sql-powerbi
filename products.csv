@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,cost_price
+1,Wireless Earbuds,Electronics,1999,1435.7
+2,Smart Watch,Electronics,3499,2512.58
+3,Bluetooth Speaker,Electronics,1499,1043.51
+4,Power Bank,Electronics,999,754.85
+5,Phone Case,Electronics,299,234.74
+6,USB Cable,Electronics,199,114.84
+7,Men T-Shirt,Fashion,599,364.46
+8,Women Kurti,Fashion,899,500.07
+9,Jeans,Fashion,1499,1155.82
+10,Sneakers,Fashion,2299,1587.12
+11,Handbag,Fashion,1299,1011.68
+12,Sunglasses,Fashion,799,483.67
+13,Mixer Grinder,Home & Kitchen,3299,1866.59
+14,Non-stick Pan,Home & Kitchen,899,679.61
+15,Water Bottle,Home & Kitchen,349,271.29
+16,Bedsheet Set,Home & Kitchen,1199,750.03
+17,Lunch Box,Home & Kitchen,449,292.78
+18,Wall Clock,Home & Kitchen,599,350.38
+19,Face Wash,Beauty,249,195.85
+20,Moisturizer,Beauty,399,249.81
+21,Lipstick,Beauty,499,335.9
+22,Hair Oil,Beauty,299,171.72
+23,Perfume,Beauty,1199,925.41
+24,Sunscreen,Beauty,449,262.18
+25,Python for Beginners,Books,499,331.04
+26,SQL Handbook,Books,449,322.21
+27,Data Analytics Guide,Books,599,440.74
+28,Novel - Fiction,Books,299,235.16
+29,Self Help Book,Books,349,228.52
+30,Exam Prep Guide,Books,399,293.49
